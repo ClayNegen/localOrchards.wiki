@@ -27,3 +27,19 @@ Added a collection of free photos to use as profile pictures and background phot
 **3/31/2020**
 Defined data to be sent to database and to populate our users and businesses
 # 
+
+Added test code
+
+Added React Router
+
+Added 404 error handling
+
+Added Maps, Profile, Activity, and Home pages
+
+Added google maps API to maps page, Created 'Cards' for locations
+
+Connected to Firebase
+
+Defined Posts, and connected activity page and profile page to firebase
+
+Defined 3 real orchards in data, and made posts from 2
