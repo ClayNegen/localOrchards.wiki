@@ -28,6 +28,10 @@ Added a collection of free photos to use as profile pictures and background phot
 Defined data to be sent to database and to populate our users and businesses
 # 
 
+**4/01/2020**
+Defined data to be sent to database and to populate our users and businesses
+# 
+
 Added test code
 
 Added React Router
